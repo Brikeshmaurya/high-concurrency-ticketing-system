@@ -1,4 +1,4 @@
-# ------------------- High-Concurrency Event Ticketing API ------------------------
+# ----High-Concurrency Event Ticketing API ----
 
 A Spring Boot backend application designed to handle high-volume ticket booking requests safely under heavy concurrent traffic.
 
