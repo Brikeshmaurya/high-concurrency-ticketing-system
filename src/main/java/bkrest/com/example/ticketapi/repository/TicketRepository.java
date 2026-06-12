@@ -1,0 +1,10 @@
+package bkrest.com.example.ticketapi.repository;
+
+
+import bkrest.com.example.ticketapi.entity.Ticket;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface TicketRepository extends JpaRepository<Ticket, Long> {
+}
